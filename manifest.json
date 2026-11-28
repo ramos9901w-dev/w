@@ -1,0 +1,77 @@
+{
+  "version": "1.0.0",
+  "classic": [
+    {
+      "file": "01-icones-desenho-mao.js",
+      "sha256": "aeba009b7328",
+      "bytes": 64395
+    },
+    {
+      "file": "09-inventario-ui.js",
+      "sha256": "2013cf1f2ddc",
+      "bytes": 17717
+    },
+    {
+      "file": "12-itens-info.js",
+      "sha256": "45c55cf58c79",
+      "bytes": 4446
+    },
+    {
+      "file": "14-mapa-minimapa.js",
+      "sha256": "851beaca57c9",
+      "bytes": 23173
+    }
+  ],
+  "module": [
+    {
+      "file": "02-cavalo-sistema.mjs",
+      "sha256": "7c305a2e46da",
+      "bytes": 48075
+    },
+    {
+      "file": "03-cavalos-trafego.mjs",
+      "sha256": "333e101668ac",
+      "bytes": 144531
+    },
+    {
+      "file": "04-mundo-a.mjs",
+      "sha256": "64ef43d0a78f",
+      "bytes": 74971
+    },
+    {
+      "file": "05-mundo-b.mjs",
+      "sha256": "aaad31b76e82",
+      "bytes": 25512
+    },
+    {
+      "file": "06-mundo-c.mjs",
+      "sha256": "8fe675649556",
+      "bytes": 289153
+    },
+    {
+      "file": "07-three-compartilhado.mjs",
+      "sha256": "4b5468efb715",
+      "bytes": 12120
+    },
+    {
+      "file": "08-combate.mjs",
+      "sha256": "c1a69619f532",
+      "bytes": 162279
+    },
+    {
+      "file": "10-arco-flecha.mjs",
+      "sha256": "5f78d236a8c5",
+      "bytes": 34134
+    },
+    {
+      "file": "11-terreno-mundo.mjs",
+      "sha256": "b2a6acdc12d8",
+      "bytes": 89226
+    },
+    {
+      "file": "13-ragdoll-motor.mjs",
+      "sha256": "94d4d475676a",
+      "bytes": 15145
+    }
+  ]
+}
